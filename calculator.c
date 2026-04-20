@@ -134,6 +134,7 @@ void main ()
 			
 			printf("El resultado es %lf \n", res);
 		}
+		printf("\n");
 	}
 	while(op > 0 && op < 7);
 	
